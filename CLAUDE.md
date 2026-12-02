@@ -42,6 +42,7 @@ Read the doc for the area you are touching before you touch it.
 | [docs/mouth.md](docs/mouth.md) | lip sync: amplitude source, invariants, sprites |
 | [docs/deploy.md](docs/deploy.md) | Pages, Worker, secrets |
 | [docs/dimensions/README.md](docs/dimensions/README.md) | architecture, modules, entities, features — by id |
+| [docs/talk-to-kids.md](docs/talk-to-kids.md) | Talk to Kids: local server, kid and guardian pages, how to run it |
 
 ## Non-negotiable
 
